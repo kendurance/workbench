@@ -1,0 +1,28 @@
+# node
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# go
+bin/
+
+# editors / os
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# env
+.env
+.env.local
+
+# tmp
+SETUP.md

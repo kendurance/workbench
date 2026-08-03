@@ -1,0 +1,17 @@
+[project]
+name = "workbench-dsa"
+version = "0.0.0"
+description = "Python solutions for the DSA half of the workbench."
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["dsa"]
+python_files = ["test_*.py"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100

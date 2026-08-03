@@ -1,0 +1,27 @@
+{
+  "name": "workbench",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.12.3",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "new": "node scripts/new-problem.mjs",
+    "index": "node scripts/gen-index.mjs",
+    "index:check": "node scripts/gen-index.mjs --check",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:py": "pytest",
+    "test:go": "go test ./...",
+    "typecheck": "tsc --noEmit",
+    "dev": "pnpm --filter gallery dev",
+    "build": "pnpm --filter gallery build",
+    "preview": "pnpm --filter gallery preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
