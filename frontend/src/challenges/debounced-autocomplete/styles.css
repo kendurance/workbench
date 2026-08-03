@@ -1,0 +1,110 @@
+/* Scoped to this component. The gallery only provides the surface. */
+.ac {
+  width: 100%;
+  max-width: 24rem;
+  font-family: var(--display);
+  position: relative;
+}
+
+.ac__label {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.ac__combobox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding-right: 10px;
+}
+
+.ac__combobox:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgb(47 75 255 / 0.12);
+}
+
+.ac__input {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  padding: 9px 11px;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  min-width: 0;
+}
+
+.ac__input:focus {
+  outline: none;
+}
+
+.ac__spinner {
+  width: 11px;
+  height: 11px;
+  border: 1.5px solid var(--rule);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: ac-spin 620ms linear infinite;
+  flex: none;
+}
+
+@keyframes ac-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ac__list {
+  position: absolute;
+  z-index: 10;
+  left: 0;
+  right: 0;
+  margin: 4px 0 0;
+  padding: 4px 0;
+  list-style: none;
+  max-height: 15rem;
+  overflow-y: auto;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  box-shadow: 0 8px 20px rgb(22 24 29 / 0.08);
+}
+
+.ac__option {
+  padding: 6px 11px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.ac__option[aria-selected='true'] {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.ac__note {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.ac__note--error {
+  color: #b02a1e;
+}
+
+/* Visible only to assistive tech. */
+.ac__live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
