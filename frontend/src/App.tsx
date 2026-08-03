@@ -1,5 +1,5 @@
 import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
-import type { ComponentType } from 'react';
+import type { ComponentType, LazyExoticComponent } from 'react';
 import type { ChallengeMeta } from './types';
 
 /**
@@ -15,7 +15,7 @@ const componentModules = import.meta.glob<{ default: ComponentType }>('./challen
 interface Challenge {
   slug: string;
   meta: ChallengeMeta;
-  Component: ComponentType;
+  Component: LazyExoticComponent<ComponentType>;
 }
 
 const challenges: Challenge[] = Object.entries(metaModules)
